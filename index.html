@@ -12,98 +12,92 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   font-family: Arial, sans-serif;
   background: #080d19;
   color: white;
-  overflow-x: hidden;
 }
 
 header {
-  padding: 24px 8%;
+  padding: 22px 8%;
+  background: #0c1425;
+  border-bottom: 1px solid #263247;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #263247;
-  background: #0c1425;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
 .logo {
-  font-size: 19px;
-  font-weight: bold;
   color: #36e0bd;
-  letter-spacing: 1px;
+  font-weight: bold;
+  font-size: 19px;
 }
 
-.logo span {
-  color: white;
-}
+.logo span { color: white; }
 
 nav a {
   color: #d1d9e8;
   text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
+  margin-left: 15px;
+  font-size: 13px;
 }
 
 .hero {
   min-height: 570px;
-  padding: 90px 8%;
+  padding: 80px 8%;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 40px;
   flex-wrap: wrap;
   background:
-    radial-gradient(ellipse at 85% 40%, #123c49 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 40%, #123c49, transparent 40%),
     #080d19;
 }
 
 .content {
-  max-width: 620px;
+  max-width: 600px;
   animation: appear 1s ease;
 }
 
 .tag {
+  display: inline-block;
   color: #36e0bd;
   border: 1px solid #36e0bd;
-  padding: 9px 15px;
+  padding: 10px 15px;
   border-radius: 30px;
-  display: inline-block;
-  margin-bottom: 25px;
   font-size: 12px;
+  margin-bottom: 25px;
   letter-spacing: 2px;
 }
 
 h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.1;
-  margin-bottom: 25px;
+  font-size: clamp(38px, 7vw, 65px);
+  margin-bottom: 22px;
 }
 
-h1 span {
-  color: #36e0bd;
-}
+h1 span { color: #36e0bd; }
 
-.content p {
+p {
   color: #b4c0d2;
   line-height: 1.8;
-  font-size: 16px;
 }
 
 .btn {
   display: inline-block;
-  margin-top: 30px;
+  margin-top: 25px;
   padding: 15px 25px;
   background: #36e0bd;
   color: #07121b;
-  text-decoration: none;
+  border: none;
   border-radius: 8px;
+  font-size: 15px;
   font-weight: bold;
+  cursor: pointer;
   transition: .3s;
 }
 
@@ -113,38 +107,29 @@ h1 span {
 }
 
 .qr {
-  width: 230px;
-  height: 230px;
+  width: 220px;
+  height: 220px;
   background: white;
+  color: #101827;
   border-radius: 20px;
   display: grid;
   place-items: center;
+  font-size: 130px;
   margin: auto;
-  animation: float 3s ease-in-out infinite;
+  animation: float 3s infinite ease-in-out;
   box-shadow: 0 0 60px #36e0bd30;
 }
 
-.qr div {
-  font-size: 125px;
-  color: #101827;
-}
-
-section {
-  padding: 75px 8%;
-}
+section { padding: 75px 8%; }
 
 .section-title {
   text-align: center;
-  margin-bottom: 45px;
+  margin-bottom: 40px;
 }
 
 .section-title h2 {
-  font-size: 32px;
-  margin-bottom: 15px;
-}
-
-.section-title p {
-  color: #9eacc1;
+  font-size: 30px;
+  margin-bottom: 12px;
 }
 
 .cards {
@@ -166,24 +151,20 @@ section {
   border-color: #36e0bd;
 }
 
-.card .icon {
+.icon {
   font-size: 35px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .card h3 {
-  margin-bottom: 13px;
   color: #36e0bd;
+  margin-bottom: 12px;
 }
 
-.card p {
-  color: #b4c0d2;
-  line-height: 1.7;
-  font-size: 14px;
-}
+.card p { font-size: 14px; }
 
 .warning {
-  background: linear-gradient(120deg, #3b1824, #171326);
+  background: #281722;
   border: 1px solid #b94a63;
   border-radius: 16px;
   padding: 35px;
@@ -192,12 +173,7 @@ section {
 
 .warning h2 {
   color: #ff758b;
-  margin-bottom: 18px;
-}
-
-.warning p {
-  color: #e3d6dc;
-  line-height: 1.8;
+  margin-bottom: 15px;
 }
 
 .steps {
@@ -209,37 +185,65 @@ section {
 
 .step {
   display: flex;
-  gap: 18px;
   align-items: center;
+  gap: 18px;
   background: #111d30;
   padding: 20px;
   border-radius: 12px;
 }
 
 .number {
-  background: #36e0bd;
-  color: #07121b;
   width: 40px;
   height: 40px;
   flex-shrink: 0;
+  background: #36e0bd;
+  color: #07121b;
+  border-radius: 50%;
   display: grid;
   place-items: center;
-  border-radius: 50%;
   font-weight: bold;
 }
 
-.step p {
-  color: #b4c0d2;
-  line-height: 1.6;
-}
-
 footer {
+  background: #0c1425;
   padding: 35px;
   text-align: center;
-  background: #0c1425;
-  color: #9eacc1;
-  line-height: 2;
   border-top: 1px solid #263247;
+}
+
+footer h3 {
+  color: #36e0bd;
+  margin-bottom: 10px;
+}
+
+/* DOLANDIRILDINIZ PENCERESİ */
+
+#uyari {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,.85);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.uyari-kutu {
+  background: #111d30;
+  border: 2px solid #ff526b;
+  border-radius: 20px;
+  padding: 40px 25px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  animation: appear .4s ease;
+}
+
+.uyari-kutu h2 {
+  color: #ff526b;
+  font-size: clamp(28px, 7vw, 42px);
+  margin-bottom: 15px;
 }
 
 @keyframes float {
@@ -248,15 +252,27 @@ footer {
 }
 
 @keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media(max-width:600px) {
   header { padding: 20px 5%; }
-  nav a { margin-left: 8px; font-size: 11px; }
-  .hero { padding: 65px 6%; text-align: center; }
-  .qr { width: 190px; height: 190px; }
+  nav a { margin-left: 7px; font-size: 11px; }
+  .hero {
+    padding: 65px 6%;
+    text-align: center;
+  }
+  .qr {
+    width: 190px;
+    height: 190px;
+  }
   section { padding: 55px 6%; }
 }
 </style>
@@ -273,73 +289,101 @@ footer {
   </nav>
 </header>
 
+<!-- ANA SAYFA -->
+
 <div class="hero" id="anasayfa">
+
   <div class="content">
     <div class="tag">SİBER GÜVENLİK FARKINDALIĞI</div>
 
-    <h1>DOLANDIRILDINIZ<span>!</span></h1>
+    <h1>QR KODUNU<br><span>OKUTTUN MU?</span></h1>
 
     <p>
-      Bilmeden okuttuğunuz QR kod sizi sahte bir
-      internet sitesine yönlendirebilir. Peki QR kod
-      dolandırıcılığı nedir ve nasıl korunabilirsiniz?
-      Öğrenmek için sayfayı inceleyin.
+      Harika bir fırsat mı? Yoksa bir tuzak mı?
+      Bilmeden okuttuğunuz QR kodların sizi nasıl
+      bir tehlikeyle karşı karşıya bırakabileceğini öğrenin.
     </p>
 
-    <a href="#bilgi" class="btn">BİLGİLENDİRMEYİ OKU →</a>
+    <button class="btn"
+    onclick="document.getElementById('uyari').style.display='flex'">
+      🎁 HEDİYEMİ AL
+    </button>
   </div>
 
-  <div class="qr">
-    <div>▦</div>
-  </div>
+  <div class="qr">▦</div>
+
 </div>
 
+<!-- QR BİLGİLENDİRME -->
+
 <section id="bilgi">
+
   <div class="section-title">
     <h2>QR KOD TEHLİKESİ NEDİR?</h2>
     <p>Bilmeniz gereken önemli bilgiler</p>
   </div>
 
   <div class="cards">
+
     <div class="card">
       <div class="icon">📱</div>
       <h3>QR Kod Nedir?</h3>
-      <p>QR kodlar, telefon kamerasıyla taranabilen ve internet bağlantısı gibi bilgileri hızlıca açmayı sağlayan karekodlardır.</p>
+      <p>
+        QR kodlar telefon kamerasıyla taranabilen,
+        internet bağlantısı ve çeşitli bilgileri
+        hızlıca açmayı sağlayan karekodlardır.
+      </p>
     </div>
 
     <div class="card">
       <div class="icon">⚠️</div>
       <h3>Sahte QR Kodlar</h3>
-      <p>Dolandırıcılar gerçek QR kodların üzerine sahte kodlar yerleştirerek kullanıcıları güvenilir olmayan sitelere yönlendirebilir.</p>
+      <p>
+        Dolandırıcılar gerçek QR kodların üzerine
+        sahte kodlar yerleştirerek kullanıcıları
+        güvenilir olmayan sitelere yönlendirebilir.
+      </p>
     </div>
 
     <div class="card">
       <div class="icon">🔐</div>
       <h3>Kişisel Bilgiler</h3>
-      <p>Sahte sitelerden şifre, banka bilgisi veya kişisel bilgiler istenebilir. Bu bilgileri paylaşmadan önce mutlaka kontrol edin.</p>
+      <p>
+        Sahte sitelerden şifre, banka bilgisi veya
+        kişisel bilgiler istenebilir. Bu bilgileri
+        paylaşmadan önce mutlaka kontrol edin.
+      </p>
     </div>
+
   </div>
 </section>
+
+<!-- UYARI -->
 
 <section>
   <div class="warning">
     <h2>🚨 DİKKAT! HER QR KOD GÜVENLİ DEĞİLDİR</h2>
     <p>
-      QR kodu taramak tek başına telefonunuzun ele geçirildiği
-      anlamına gelmez. Ancak açılan şüpheli bağlantılara
-      güvenmek, kişisel bilgilerinizi paylaşmak veya bilinmeyen
-      dosyaları indirmek tehlikeli olabilir.
+      QR kodu taramak tek başına telefonunuzun ele
+      geçirildiği anlamına gelmez. Ancak açılan
+      şüpheli bağlantılara güvenmek, kişisel bilgilerinizi
+      paylaşmak veya bilinmeyen dosyaları indirmek
+      tehlikeli olabilir.
     </p>
   </div>
 </section>
 
+<!-- KORUNMA -->
+
 <section id="korunma">
+
   <div class="section-title">
     <h2>KENDİNİ NASIL KORURSUN?</h2>
     <p>Bu 5 önemli güvenlik kuralını unutma.</p>
   </div>
 
   <div class="steps">
+
     <div class="step">
       <div class="number">1</div>
       <p>QR kodu tarattıktan sonra açılan bağlantıyı kontrol et.</p>
@@ -364,14 +408,41 @@ footer {
       <div class="number">5</div>
       <p>Şüpheli QR kodları gördüğünde yetkililere bildir.</p>
     </div>
+
   </div>
 </section>
+
+<!-- ALT BİLGİ -->
 
 <footer>
   <h3>GOSB TADIM JALE SİBERAY</h3>
   <p>Siber güvenlik farkındalığı için hazırlanmıştır.</p>
   <p>Güvende kal, bilinçli ol!</p>
 </footer>
+
+<!-- DOLANDIRILDINIZ EKRANI -->
+
+<div id="uyari">
+
+  <div class="uyari-kutu">
+
+    <h2>DOLANDIRILDINIZ!</h2>
+
+    <p style="color:white;margin-bottom:10px">
+      Bilgilendirme için butona basın.
+    </p>
+
+    <button class="btn"
+    onclick="
+      document.getElementById('uyari').style.display='none';
+      document.getElementById('bilgi').scrollIntoView({behavior:'smooth'});
+    ">
+      BİLGİLENDİRME
+    </button>
+
+  </div>
+
+</div>
 
 </body>
 </html>
