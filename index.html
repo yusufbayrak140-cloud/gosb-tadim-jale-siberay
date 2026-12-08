@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOSB TADIM JALE SİBERAY</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: white;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 24px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #263247;
+  background: #0c1425;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: bold;
+  color: #36e0bd;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: white;
+}
+
+nav a {
+  color: #d1d9e8;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  background:
+    radial-gradient(ellipse at 85% 40%, #123c49 0%, transparent 40%),
+    #080d19;
+}
+
+.content {
+  max-width: 620px;
+  animation: appear 1s ease;
+}
+
+.tag {
+  color: #36e0bd;
+  border: 1px solid #36e0bd;
+  padding: 9px 15px;
+  border-radius: 30px;
+  display: inline-block;
+  margin-bottom: 25px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+h1 span {
+  color: #36e0bd;
+}
+
+.content p {
+  color: #b4c0d2;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 25px;
+  background: #36e0bd;
+  color: #07121b;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px #36e0bd55;
+}
+
+.qr {
+  width: 230px;
+  height: 230px;
+  background: white;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  animation: float 3s ease-in-out infinite;
+  box-shadow: 0 0 60px #36e0bd30;
+}
+
+.qr div {
+  font-size: 125px;
+  color: #101827;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.section-title p {
+  color: #9eacc1;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #111d30;
+  border: 1px solid #273750;
+  border-radius: 15px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #36e0bd;
+}
+
+.card .icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 13px;
+  color: #36e0bd;
+}
+
+.card p {
+  color: #b4c0d2;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.warning {
+  background: linear-gradient(120deg, #3b1824, #171326);
+  border: 1px solid #b94a63;
+  border-radius: 16px;
+  padding: 35px;
+  text-align: center;
+}
+
+.warning h2 {
+  color: #ff758b;
+  margin-bottom: 18px;
+}
+
+.warning p {
+  color: #e3d6dc;
+  line-height: 1.8;
+}
+
+.steps {
+  display: grid;
+  gap: 18px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.step {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  background: #111d30;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.number {
+  background: #36e0bd;
+  color: #07121b;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.step p {
+  color: #b4c0d2;
+  line-height: 1.6;
+}
+
+footer {
+  padding: 35px;
+  text-align: center;
+  background: #0c1425;
+  color: #9eacc1;
+  line-height: 2;
+  border-top: 1px solid #263247;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+  header { padding: 20px 5%; }
+  nav a { margin-left: 8px; font-size: 11px; }
+  .hero { padding: 65px 6%; text-align: center; }
+  .qr { width: 190px; height: 190px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GOSB TADIM <span>JALE SİBERAY</span></div>
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#bilgi">Bilgilendirme</a>
+    <a href="#korunma">Korunma</a>
+  </nav>
+</header>
+
+<div class="hero" id="anasayfa">
+  <div class="content">
+    <div class="tag">SİBER GÜVENLİK FARKINDALIĞI</div>
+
+    <h1>DOLANDIRILDINIZ<span>!</span></h1>
+
+    <p>
+      Bilmeden okuttuğunuz QR kod sizi sahte bir
+      internet sitesine yönlendirebilir. Peki QR kod
+      dolandırıcılığı nedir ve nasıl korunabilirsiniz?
+      Öğrenmek için sayfayı inceleyin.
+    </p>
+
+    <a href="#bilgi" class="btn">BİLGİLENDİRMEYİ OKU →</a>
+  </div>
+
+  <div class="qr">
+    <div>▦</div>
+  </div>
+</div>
+
+<section id="bilgi">
+  <div class="section-title">
+    <h2>QR KOD TEHLİKESİ NEDİR?</h2>
+    <p>Bilmeniz gereken önemli bilgiler</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>QR Kod Nedir?</h3>
+      <p>QR kodlar, telefon kamerasıyla taranabilen ve internet bağlantısı gibi bilgileri hızlıca açmayı sağlayan karekodlardır.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚠️</div>
+      <h3>Sahte QR Kodlar</h3>
+      <p>Dolandırıcılar gerçek QR kodların üzerine sahte kodlar yerleştirerek kullanıcıları güvenilir olmayan sitelere yönlendirebilir.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔐</div>
+      <h3>Kişisel Bilgiler</h3>
+      <p>Sahte sitelerden şifre, banka bilgisi veya kişisel bilgiler istenebilir. Bu bilgileri paylaşmadan önce mutlaka kontrol edin.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="warning">
+    <h2>🚨 DİKKAT! HER QR KOD GÜVENLİ DEĞİLDİR</h2>
+    <p>
+      QR kodu taramak tek başına telefonunuzun ele geçirildiği
+      anlamına gelmez. Ancak açılan şüpheli bağlantılara
+      güvenmek, kişisel bilgilerinizi paylaşmak veya bilinmeyen
+      dosyaları indirmek tehlikeli olabilir.
+    </p>
+  </div>
+</section>
+
+<section id="korunma">
+  <div class="section-title">
+    <h2>KENDİNİ NASIL KORURSUN?</h2>
+    <p>Bu 5 önemli güvenlik kuralını unutma.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="number">1</div>
+      <p>QR kodu tarattıktan sonra açılan bağlantıyı kontrol et.</p>
+    </div>
+
+    <div class="step">
+      <div class="number">2</div>
+      <p>Tanımadığın ve güvenmediğin sitelere girme.</p>
+    </div>
+
+    <div class="step">
+      <div class="number">3</div>
+      <p>Şifrelerini ve banka bilgilerini şüpheli sayfalara yazma.</p>
+    </div>
+
+    <div class="step">
+      <div class="number">4</div>
+      <p>Bilinmeyen kaynaklardan dosya indirme.</p>
+    </div>
+
+    <div class="step">
+      <div class="number">5</div>
+      <p>Şüpheli QR kodları gördüğünde yetkililere bildir.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>GOSB TADIM JALE SİBERAY</h3>
+  <p>Siber güvenlik farkındalığı için hazırlanmıştır.</p>
+  <p>Güvende kal, bilinçli ol!</p>
+</footer>
+
+</body>
+</html>
